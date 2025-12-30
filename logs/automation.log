@@ -1,0 +1,24 @@
+12:26:17.542 [main] INFO  api.test.UserTests - ************* Creating User ***************
+12:26:21.179 [main] INFO  api.test.UserTests - ************* User is created ***************
+12:26:21.205 [main] INFO  api.test.UserTests - ************* Get the User ***************
+12:26:22.867 [main] INFO  api.test.UserTests - ************* User info is displayed ***************
+12:26:22.887 [main] INFO  api.test.UserTests - ************* updating User ***************
+12:26:25.930 [main] INFO  api.test.UserTests - ************* updated the User ***************
+12:26:25.943 [main] INFO  api.test.UserTests - ************* deleting User ***************
+12:26:27.390 [main] INFO  api.test.UserTests - ************* User is deleted ***************
+12:52:30.580 [main] INFO  api.test.UserTests - ************* Creating User ***************
+12:52:34.343 [main] INFO  api.test.UserTests - ************* User is created ***************
+12:52:34.358 [main] INFO  api.test.UserTests - ************* Get the User ***************
+12:52:35.912 [main] INFO  api.test.UserTests - ************* User info is displayed ***************
+12:52:35.922 [main] INFO  api.test.UserTests - ************* updating User ***************
+12:52:39.078 [main] INFO  api.test.UserTests - ************* updated the User ***************
+12:52:39.086 [main] INFO  api.test.UserTests - ************* deleting User ***************
+12:52:40.618 [main] INFO  api.test.UserTests - ************* User is deleted ***************
+11:32:07.078 [main] INFO  api.test.UserTests - ************* Creating User ***************
+11:32:08.876 [main] INFO  api.test.UserTests - ************* User is created ***************
+11:32:08.879 [main] INFO  api.test.UserTests - ************* Get the User ***************
+11:32:10.122 [main] INFO  api.test.UserTests - ************* User info is displayed ***************
+11:32:10.126 [main] INFO  api.test.UserTests - ************* updating User ***************
+11:32:12.931 [main] INFO  api.test.UserTests - ************* updated the User ***************
+11:32:12.935 [main] INFO  api.test.UserTests - ************* deleting User ***************
+11:32:14.365 [main] INFO  api.test.UserTests - ************* User is deleted ***************

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-30T11:32:06 IST" name="Suite" finished-at="2025-12-30T11:32:14 IST" duration-ms="7543">
+    <groups>
+    </groups>
+    <test started-at="2025-12-30T11:32:06 IST" name="Test" finished-at="2025-12-30T11:32:14 IST" duration-ms="7543">
+      <class name="api.test.UserTests">
+        <test-method is-config="true" signature="setupData()[pri:0, instance:api.test.UserTests@4facf68f]" started-at="2025-12-30T11:32:06 IST" name="setupData" finished-at="2025-12-30T11:32:07 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupData -->
+        <test-method signature="testPostUser()[pri:1, instance:api.test.UserTests@4facf68f]" started-at="2025-12-30T11:32:07 IST" name="testPostUser" finished-at="2025-12-30T11:32:08 IST" duration-ms="1800" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUserByname()[pri:2, instance:api.test.UserTests@4facf68f]" started-at="2025-12-30T11:32:08 IST" name="testGetUserByname" finished-at="2025-12-30T11:32:10 IST" duration-ms="1244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserByname -->
+        <test-method signature="testUpdateByUsername()[pri:3, instance:api.test.UserTests@4facf68f]" started-at="2025-12-30T11:32:10 IST" name="testUpdateByUsername" finished-at="2025-12-30T11:32:12 IST" duration-ms="2807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateByUsername -->
+        <test-method signature="testDeleteUserByname()[pri:4, instance:api.test.UserTests@4facf68f]" started-at="2025-12-30T11:32:12 IST" name="testDeleteUserByname" finished-at="2025-12-30T11:32:14 IST" duration-ms="1431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserByname -->
+      </class> <!-- api.test.UserTests -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
